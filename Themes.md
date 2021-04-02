@@ -26,10 +26,6 @@ Below is a list of all of the themes (with screenshots) that [setup](https://git
 
 ![barbuk](https://github.com/RayYH/setup/raw/master/themes/barbuk/barbuk.png)
 
-## binaryanomaly
-
-![binaryanomaly](https://github.com/RayYH/setup/raw/master/themes/binaryanomaly/binaryanomaly.png)
-
 ## bira
 
 ![bira](https://github.com/RayYH/setup/raw/master/themes/bira/bira.png)
@@ -165,10 +161,6 @@ Below is a list of all of the themes (with screenshots) that [setup](https://git
 ## nwinkler
 
 ![nwinkler](https://github.com/RayYH/setup/raw/master/themes/nwinkler/nwinkler.png)
-
-## nwinkler_random_colors
-
-![nwinkler_random_colors](https://github.com/RayYH/setup/raw/master/themes/nwinkler_random_colors/nwinkler_random_colors.png)
 
 ## parrot
 
