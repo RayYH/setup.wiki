@@ -55,7 +55,7 @@ Install some fonts.
 + qd-better-comic-sans-font
 + Source Code Pro
 
-## System Preferences
+## Software Preferences
 
 All preferences files are located at:
 
